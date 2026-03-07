@@ -1,1 +1,1 @@
-# helmet-detection-yolov8
+This project implements a Helmet Detection system using YOLOv8 to identify whether a person is wearing a helmet or not. The model uses object detection techniques to detect helmets in images, videos, or real-time webcam streams.
